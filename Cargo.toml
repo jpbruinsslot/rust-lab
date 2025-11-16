@@ -1,0 +1,13 @@
+[package]
+name = "rust-lab"
+version = "0.1.0"
+edition = "2024"
+
+[profile.dev]
+# ensures full symbol information
+debug = true
+
+# no compiler optimizations
+opt-level = 0
+
+[dependencies]
